@@ -51,3 +51,9 @@ if (ckargs(ac)) {
 
 > - Ensures that exactly 3 arguments are passed: the client executable, the server PID, and the message.
 > - If the argument count is incorrect, it prints an error message and returns `false`.
+
+<p align="center">
+<a href="https://github.com/pin3dev/42_Minitalk/wiki"> Previous ⬅️ </a>• 
+<a href="#"> Top ⬆️ </a>• 
+<a href="https://github.com/pin3dev/42_Minitalk/wiki/server">Next ➡️ </a>
+</p>
