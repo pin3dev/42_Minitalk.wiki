@@ -40,5 +40,5 @@ This project is part of the 42 curriculum and focuses on inter-process communica
 - Helper functions from **libft.a** and **libftprintf.a** libraries, to support the main communication process.
 
 <p align="center">
-<a href="#">Next ➡️</a>
+<a href="https://github.com/pin3dev/42_Minitalk/wiki/client">Next ➡️</a>
 </p> 
