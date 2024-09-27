@@ -28,6 +28,6 @@ signal(SIGUSR2, decoder); // Sets up the signal handler for SIGUSR2
 > - The bin counter keeps track of the number of bits received, and it resets after 8 bits (one full character).
 
 <p align="center">
-<a href="https://github.com/pin3dev/42_ft_Printf/wiki"> Previous ⬅️ </a>• 
+<a href="https://github.com/pin3dev/42_Minitalk/wiki/client"> Previous ⬅️ </a>• 
 <a href="#"> Top ⬆️ </a>  
 </p>
